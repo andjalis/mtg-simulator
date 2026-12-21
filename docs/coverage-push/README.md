@@ -7,6 +7,8 @@ honest numbers only, never fake behaviour.
 The open work is in [TODO.md](TODO.md). This page explains how the push works, so anyone (a person or a new lead
 session) can pick it up.
 
+Proposed change of approach, with measurements: [2026-12-21](plans/2026-12-21-change-of-approach.md).
+
 ## Where we are
 
 | When (UTC) | main | Full | Share | Simplified | Partial | vs baseline |
